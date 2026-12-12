@@ -1,4 +1,5 @@
 
 
-                         statement  ::=  argument ( "<" | "⩽" | "⩾" | ">" ) ` argument ;
+                         statement  ::=  argument ( "<" | "⩽" | "⩾" | ">" ) ` argument - INEQUALITY_OPERATOR ;
+
 
